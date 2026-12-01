@@ -31,14 +31,14 @@
   "uid": "d74afbc7-0de5-491c-be05-4e9c31f736ac"
  },
  "5591cfa3-6336-41ab-a37a-7c57aa28ab5f": {
-  "net": "2026-12-02T20:30:00Z",
+  "net": "2026-12-03T20:16:00Z",
   "status": "Go for Launch",
   "sent": [],
   "live": false,
   "nets": {
-   "ll2": "2026-12-02T20:30:00Z"
+   "ll2": "2026-12-03T20:16:00Z"
   },
-  "seq": 0,
+  "seq": 1,
   "uid": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f"
  },
  "8bf5f61e-a7e1-41e6-aede-7b87e4beebab": {
