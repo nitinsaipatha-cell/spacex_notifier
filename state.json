@@ -5,21 +5,21 @@
   "last_error": ""
  },
  "5591cfa3-6336-41ab-a37a-7c57aa28ab5f": {
-  "net": "2026-12-04T20:02:00Z",
+  "net": "2026-12-04T20:17:56Z",
   "status": "Go for Launch",
   "sent": [
    "24h"
   ],
   "live": false,
   "nets": {
-   "ll2": "2026-12-04T20:02:00Z"
+   "ll2": "2026-12-04T20:17:56Z"
   },
-  "seq": 2,
+  "seq": 3,
   "uid": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f"
  },
  "8bf5f61e-a7e1-41e6-aede-7b87e4beebab": {
   "net": "2026-12-04T12:55:00Z",
-  "status": "Go for Launch",
+  "status": "Launch in Flight",
   "sent": [
    "24h"
   ],
