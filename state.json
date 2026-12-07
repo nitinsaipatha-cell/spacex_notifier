@@ -4,21 +4,6 @@
   "alerted": false,
   "last_error": ""
  },
- "5591cfa3-6336-41ab-a37a-7c57aa28ab5f": {
-  "net": "2026-12-05T21:00:00Z",
-  "status": "Go for Launch",
-  "sent": [
-   "24h",
-   "1h",
-   "10min"
-  ],
-  "live": true,
-  "nets": {
-   "ll2": "2026-12-05T21:00:00Z"
-  },
-  "seq": 5,
-  "uid": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f"
- },
  "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c": {
   "net": "2026-12-07T15:50:00Z",
   "status": "Go for Launch",
@@ -45,7 +30,7 @@
  },
  "204d06d4-dc38-4551-9f8b-129db30504c5": {
   "net": "2026-12-13T00:20:00Z",
-  "status": "To Be Confirmed",
+  "status": "Go for Launch",
   "sent": [],
   "live": false,
   "nets": {
