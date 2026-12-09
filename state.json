@@ -4,23 +4,12 @@
   "alerted": false,
   "last_error": ""
  },
- "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c": {
-  "net": "2026-12-07T15:50:00Z",
+ "8fca9e92-5fe8-405e-8713-a4c9ccff9c95": {
+  "net": "2026-12-10T14:00:00Z",
   "status": "Go for Launch",
   "sent": [
    "24h"
   ],
-  "live": false,
-  "nets": {
-   "ll2": "2026-12-07T15:50:00Z"
-  },
-  "seq": 2,
-  "uid": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c"
- },
- "8fca9e92-5fe8-405e-8713-a4c9ccff9c95": {
-  "net": "2026-12-10T14:00:00Z",
-  "status": "Go for Launch",
-  "sent": [],
   "live": false,
   "nets": {
    "ll2": "2026-12-10T14:00:00Z"
