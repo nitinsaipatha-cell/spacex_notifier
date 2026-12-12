@@ -38,5 +38,27 @@
   },
   "seq": 1,
   "uid": "05ffd064-8ad7-417e-a36c-905f046c602f"
+ },
+ "9b9db235-8ffb-4569-b09b-0e852ad231a0": {
+  "net": "2026-12-19T08:53:00Z",
+  "status": "Go for Launch",
+  "sent": [],
+  "live": false,
+  "nets": {
+   "ll2": "2026-12-19T08:53:00Z"
+  },
+  "seq": 0,
+  "uid": "9b9db235-8ffb-4569-b09b-0e852ad231a0"
+ },
+ "3cdb9dee-b5cb-406c-bbd1-06a219930fb7": {
+  "net": "2026-12-19T16:35:00Z",
+  "status": "Go for Launch",
+  "sent": [],
+  "live": false,
+  "nets": {
+   "ll2": "2026-12-19T16:35:00Z"
+  },
+  "seq": 0,
+  "uid": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7"
  }
 }
