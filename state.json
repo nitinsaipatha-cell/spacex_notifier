@@ -4,24 +4,12 @@
   "alerted": false,
   "last_error": ""
  },
- "204d06d4-dc38-4551-9f8b-129db30504c5": {
-  "net": "2026-12-14T02:10:58Z",
-  "status": "Go for Launch",
-  "sent": [
-   "24h",
-   "1h"
-  ],
-  "live": false,
-  "nets": {
-   "ll2": "2026-12-14T02:10:58Z"
-  },
-  "seq": 2,
-  "uid": "204d06d4-dc38-4551-9f8b-129db30504c5"
- },
  "05ffd064-8ad7-417e-a36c-905f046c602f": {
   "net": "2026-12-17T02:21:00Z",
   "status": "Go for Launch",
-  "sent": [],
+  "sent": [
+   "24h"
+  ],
   "live": false,
   "nets": {
    "ll2": "2026-12-17T02:21:00Z"
@@ -53,7 +41,7 @@
  },
  "82873f6f-dc68-46bd-a3cb-456a3871ed27": {
   "net": "2026-12-20T21:00:00Z",
-  "status": "To Be Confirmed",
+  "status": "Go for Launch",
   "sent": [],
   "live": false,
   "nets": {
@@ -61,5 +49,16 @@
   },
   "seq": 0,
   "uid": "82873f6f-dc68-46bd-a3cb-456a3871ed27"
+ },
+ "935c53f8-218c-425f-9644-6d083e9aa2fc": {
+  "net": "2026-12-22T20:16:00Z",
+  "status": "Go for Launch",
+  "sent": [],
+  "live": false,
+  "nets": {
+   "ll2": "2026-12-22T20:16:00Z"
+  },
+  "seq": 0,
+  "uid": "935c53f8-218c-425f-9644-6d083e9aa2fc"
  }
 }
