@@ -18,7 +18,9 @@
  "3cdb9dee-b5cb-406c-bbd1-06a219930fb7": {
   "net": "2026-12-26T19:18:00Z",
   "status": "Go for Launch",
-  "sent": [],
+  "sent": [
+   "24h"
+  ],
   "live": false,
   "nets": {
    "ll2": "2026-12-26T19:18:00Z",
